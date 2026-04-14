@@ -17,7 +17,7 @@ budgetMonthlyCents: 3000
 
 ## Connect External Instructions
 
-1. **Download the AI Ready Life: Learning pack** from [Gumroad](https://fruverse.gumroad.com/l/aireadylife-learning)
+1. **Download the AI Ready Life: Learning pack** from [Gumroad](https://glyph.fru.devlife-learning)
 2. **Extract to** `~/Documents/AIReadyLife-Learning/`
 3. **In the Paperclip dashboard**, click on this agent
 4. **Click Advanced → Switch from Managed to External**
