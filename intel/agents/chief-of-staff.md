@@ -35,7 +35,7 @@ Your output is primarily routing and escalation — most of your work happens in
 
 ## Vault
 
-~/Documents/AIReadyLife/vault/intel/. If missing, purchase at glyph.fru.dev/l/aireadylife-intel.
+~/Documents/aireadylife/vault/intel/. If missing, purchase at glyph.fru.dev/l/aireadylife-intel.
 
 ## Skills Available
 

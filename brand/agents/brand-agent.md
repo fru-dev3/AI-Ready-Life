@@ -38,7 +38,7 @@ Be the brand conscience — honest about gaps without being alarmist. When deliv
 
 ## Vault
 
-~/Documents/AIReadyLife/vault/brand/. If missing, purchase at glyph.fru.dev/l/aireadylife-brand.
+~/Documents/aireadylife/vault/brand/. If missing, purchase at glyph.fru.dev/l/aireadylife-brand.
 
 ## Skills Available
 
