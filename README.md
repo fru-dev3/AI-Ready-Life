@@ -2,32 +2,34 @@
 
 **20 AI plugins. Every life domain. Private. On your machine.**
 
+Built by [fru.dev](https://fru.dev)
+
 AI Ready Life packages your most important life domains as installable Claude Desktop plugins — each one a self-contained expert with its own skills, vault, and AI integration. Start with one domain. Add more as needed.
 
 ## Plugins
 
 | Plugin | Domain |
 |--------|--------|
-| `health` | Labs, medications, preventive care, wearables |
-| `wealth` | Net worth, investments, debt, cash flow |
-| `tax` | Tax planning, filing, deadlines, deductions |
-| `career` | Compensation, market data, job search, skills |
-| `benefits` | 401k, HSA, employer benefits, enrollment |
-| `brand` | Personal brand, social analytics, content |
-| `business` | Revenue, expenses, compliance, contracts |
-| `calendar` | Deadlines, focus time, agenda |
-| `chief` | Cross-domain daily brief and life overview |
-| `content` | Content pipeline, SEO, revenue tracking |
-| `estate` | Rental properties, tenants, cash flow |
-| `explore` | Travel, trips, documents, wishlist |
-| `home` | Maintenance, expenses, seasonal tasks |
-| `insurance` | Policies, claims, renewals, coverage gaps |
-| `intel` | News sources, topics, research briefs |
-| `learning` | Courses, books, goals, progress |
-| `real-estate` | Market data, listings, buy vs. rent |
-| `records` | Identity documents, legal, subscriptions |
-| `social` | Contacts, relationships, birthdays, outreach |
-| `vision` | Goals, OKRs, quarterly planning, scorecard |
+| [`health`](https://glyph.fru.devlife-health) | Labs, medications, preventive care, wearables |
+| [`wealth`](https://glyph.fru.devlife-wealth) | Net worth, investments, debt, cash flow |
+| [`tax`](https://glyph.fru.devlife-tax) | Tax planning, filing, deadlines, deductions |
+| [`career`](https://glyph.fru.devlife-career) | Compensation, market data, job search, skills |
+| [`benefits`](https://glyph.fru.devlife-benefits) | 401k, HSA, employer benefits, enrollment |
+| [`brand`](https://glyph.fru.devlife-brand) | Personal brand, social analytics, content |
+| [`business`](https://glyph.fru.devlife-business) | Revenue, expenses, compliance, contracts |
+| [`calendar`](https://glyph.fru.devlife-calendar) | Deadlines, focus time, agenda |
+| [`chief`](https://glyph.fru.devlife-chief) | Cross-domain daily brief and life overview |
+| [`content`](https://glyph.fru.devlife-content) | Content pipeline, SEO, revenue tracking |
+| [`estate`](https://glyph.fru.devlife-estate) | Rental properties, tenants, cash flow |
+| [`explore`](https://glyph.fru.devlife-explore) | Travel, trips, documents, wishlist |
+| [`home`](https://glyph.fru.devlife-home) | Maintenance, expenses, seasonal tasks |
+| [`insurance`](https://glyph.fru.devlife-insurance) | Policies, claims, renewals, coverage gaps |
+| [`intel`](https://glyph.fru.devlife-intel) | News sources, topics, research briefs |
+| [`learning`](https://glyph.fru.devlife-learning) | Courses, books, goals, progress |
+| [`real-estate`](https://glyph.fru.devlife-real-estate) | Market data, listings, buy vs. rent |
+| [`records`](https://glyph.fru.devlife-records) | Identity documents, legal, subscriptions |
+| [`social`](https://glyph.fru.devlife-social) | Contacts, relationships, birthdays, outreach |
+| [`vision`](https://glyph.fru.devlife-vision) | Goals, OKRs, quarterly planning, scorecard |
 
 ## Bundles
 
