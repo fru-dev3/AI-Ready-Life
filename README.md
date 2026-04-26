@@ -1,6 +1,6 @@
 # AI Ready Life
 
-**Meet your AI team.** 20 agents that manage every domain of your life — health, wealth, taxes, career, and more. Installed once. Runs locally on your machine. Your data stays yours.
+**Meet your AI team.** Agents that manage every domain of your life — health, wealth, career, and more. Installed once. Runs locally on your machine. Your data stays yours.
 
 Built by [fru.dev](https://fru.dev) · Site: [aireadyu.dev](https://aireadyu.dev)
 
@@ -27,31 +27,17 @@ Each plugin reads only its own vault folder. Each vault stays on your machine. N
 |---|---|---|
 | [`health`](https://glyph.fru.devlife-health) | Labs, medications, preventive care, wearables | $29 |
 | [`wealth`](https://glyph.fru.devlife-wealth) | Net worth, investments, debt, cash flow | $29 |
-| [`tax`](https://glyph.fru.devlife-tax) | Tax planning, filing, deadlines, deductions | $29 |
 | [`career`](https://glyph.fru.devlife-career) | Compensation, market data, job search, skills | $29 |
-| [`benefits`](https://glyph.fru.devlife-benefits) | 401k, HSA, employer benefits, enrollment | $29 |
-| [`brand`](https://glyph.fru.devlife-brand) | Personal brand, social analytics, content | $29 |
-| [`business`](https://glyph.fru.devlife-business) | Revenue, expenses, compliance, contracts | $29 |
 | [`calendar`](https://glyph.fru.devlife-calendar) | Deadlines, focus time, agenda | $29 |
-| [`chief`](https://glyph.fru.devlife-chief) | Cross-domain daily brief and life overview | $29 |
-| [`content`](https://glyph.fru.devlife-content) | Content pipeline, SEO, revenue tracking | $29 |
-| [`estate`](https://glyph.fru.devlife-estate) | Rental properties, tenants, cash flow | $29 |
+| [`insurance`](https://glyph.fru.devlife-insurance) | Policies, claims, renewals, coverage gaps | $29 |
+| [`vision`](https://glyph.fru.devlife-vision) | Goals, OKRs, quarterly planning, scorecard | $29 |
 | [`explore`](https://glyph.fru.devlife-explore) | Travel, trips, documents, wishlist | $19 |
 | [`home`](https://glyph.fru.devlife-home) | Maintenance, expenses, seasonal tasks | $19 |
-| [`insurance`](https://glyph.fru.devlife-insurance) | Policies, claims, renewals, coverage gaps | $29 |
-| [`intel`](https://glyph.fru.devlife-intel) | News sources, topics, research briefs | $19 |
 | [`learning`](https://glyph.fru.devlife-learning) | Courses, books, goals, progress | $19 |
-| [`real-estate`](https://glyph.fru.devlife-real-estate) | Market data, listings, buy vs. rent | $19 |
 | [`records`](https://glyph.fru.devlife-records) | Identity documents, legal, subscriptions | $19 |
 | [`social`](https://glyph.fru.devlife-social) | Contacts, relationships, birthdays, outreach | $19 |
-| [`vision`](https://glyph.fru.devlife-vision) | Goals, OKRs, quarterly planning, scorecard | $29 |
 
-### Bundles
-
-| Bundle | What's inside | Price |
-|---|---|---|
-| [Core](https://glyph.fru.devlife-core) | health + wealth + tax + career | $79 |
-| [Complete](https://glyph.fru.devlife-complete) | all 20 domains | $199 |
+More domains (taxes, benefits, brand, business, content, real estate, intel) are in development and will be added as they're tested.
 
 ---
 
