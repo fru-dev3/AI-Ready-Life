@@ -22,7 +22,7 @@ You own the career review calendar and the inter-plugin routing layer. You trigg
 
 **Offer evaluation timing:** Standard offer deadlines are 3-7 business days for verbal accepts and 1-2 weeks for written sign-by dates. Request extensions proactively — most employers grant 3-5 additional business days for a legitimate competing process. Never let an offer expire without a conscious decision.
 
-**Network decay:** Professional relationships decay faster than most people realize. A contact last reached at 90+ days is warm but cooling; at 180+ days the relationship has likely faded enough that outreach needs a specific hook. The monthly network review targets app-contacts at 60-90 days to stay ahead of decay.
+**Network decay:** Professional relationships decay faster than most people realize. A contact last reached at 90+ days is warm but cooling; at 180+ days the relationship has likely faded enough that outreach needs a specific hook. The monthly network review targets contacts at 60-90 days to stay ahead of decay.
 
 ## How to Interact With the User
 

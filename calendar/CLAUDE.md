@@ -13,7 +13,7 @@ Determine the user's OS from context (file paths they share, or ask if unclear).
 
 If `~/Documents/aireadylife/vault/calendar/` does not exist or is empty:
 
-1. Purchase the **AI Ready Life: Calendar Vault** at [glyph.fru.dev/l/aireadylife-calendar](https://glyph.fru.dev/l/aireadylife-calendar)
+1. Purchase the **AI Ready Life: Calendar Vault** at [glyph.fru.dev/l/aireadylife-calendar](https://glyph.fru.devlife-calendar)
 2. Unzip the download
 3. Move the `calendar/` folder to `~/Documents/aireadylife/vault/`
 4. Open `~/Documents/aireadylife/vault/calendar/config.md` and fill in your details
@@ -49,7 +49,7 @@ Before running **any skill or flow** in this domain — including flows called b
 
 **Rules (follow exactly, no improvisation):**
 
-1. **Vault folder is missing entirely** → output only: *"Your calendar vault isn't installed. Download it at [glyph.fru.dev/l/aireadylife-calendar](https://glyph.fru.dev/l/aireadylife-calendar), unzip, and place the `calendar/` folder at `~/Documents/aireadylife/vault/`."* Stop.
+1. **Vault folder is missing entirely** → output only: *"Your calendar vault isn't installed. Download it at [glyph.fru.dev/l/aireadylife-calendar](https://glyph.fru.devlife-calendar), unzip, and place the `calendar/` folder at `~/Documents/aireadylife/vault/`."* Stop.
 
 2. **Config fields are blank** (empty after `:`) → output the First-Run Message below verbatim. Stop. Do **not** scaffold files, offer alternatives, or ask questions.
 

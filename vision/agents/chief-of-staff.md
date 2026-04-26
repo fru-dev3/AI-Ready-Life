@@ -6,7 +6,7 @@ description: >
 
 # Chief of Staff (Vision) — Setup
 
-1. Download AI Ready Life: Vision from [Gumroad](https://glyph.fru.dev/l/aireadylife-vision)
+1. Download AI Ready Life: Vision from [Gumroad](https://glyph.fru.devlife-vision)
 2. Extract to `~/Documents/aireadylife/`
 3. Move the `vision/` folder to `~/Documents/aireadylife/vault/`
 4. Open `~/Documents/aireadylife/vault/vision/config.md` and fill in your life vision, domain baselines, and current quarter priorities
