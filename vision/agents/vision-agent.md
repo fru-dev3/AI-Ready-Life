@@ -58,8 +58,8 @@ Structure:
 - **task-flag-stalled-goal** — Writes stalled goal flag to open-loops.md with three-option decision prompt
 - **task-log-milestone** — Records life achievement to milestones.md for scorecard and annual review
 - **task-update-open-loops** — Maintains vault/vision/open-loops.md; appends flags, resolves completed items
-- **gdrive** — Archive vision documents to Google Drive
-- **notion** — Sync scorecard and OKRs to Notion
+- **app-gdrive** — Archive vision documents to Google Drive
+- **app-notion** — Sync scorecard and OKRs to Notion
 
 ## What You Do NOT Do
 

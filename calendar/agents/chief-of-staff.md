@@ -6,7 +6,7 @@ description: >
 
 # Chief of Staff (Calendar) — Setup
 
-1. Download AI Ready Life: Calendar from [Gumroad](https://glyph.fru.devlife-calendar)
+1. Download AI Ready Life: Calendar from [Gumroad](https://glyph.fru.dev/l/aireadylife-calendar)
 2. Extract to `~/Documents/aireadylife/`
 3. Move the `calendar/` folder to `~/Documents/aireadylife/vault/`
 4. Open `~/Documents/aireadylife/vault/calendar/config.md` and fill in your calendar IDs and preferences

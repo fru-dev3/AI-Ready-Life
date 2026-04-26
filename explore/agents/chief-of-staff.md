@@ -6,7 +6,7 @@ description: >
 
 # Chief of Staff (Explore) — Setup
 
-1. Download AI Ready Life: Explore from [Gumroad](https://glyph.fru.devlife-explore)
+1. Download AI Ready Life: Explore from [Gumroad](https://glyph.fru.dev/l/aireadylife-explore)
 2. Extract to `~/Documents/aireadylife/`
 3. Move the `explore/` folder to `~/Documents/aireadylife/vault/`
 4. Open `~/Documents/aireadylife/vault/explore/config.md` and fill in traveler details, passport information, loyalty program accounts, and travel preferences
