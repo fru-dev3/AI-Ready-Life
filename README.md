@@ -27,6 +27,7 @@ Each plugin reads only its own vault folder. Each vault stays on your machine. N
 |---|---|---|
 | [`health`](https://glyph.fru.devlife-health) | Labs, medications, preventive care, wearables | $29 |
 | [`wealth`](https://glyph.fru.devlife-wealth) | Net worth, investments, debt, cash flow | $29 |
+| [`tax`](https://glyph.fru.devlife-tax) | Deadlines, estimates, deductions, year-end planning, CPA packet | $29 |
 | [`career`](https://glyph.fru.devlife-career) | Compensation, market data, job search, skills | $29 |
 | [`calendar`](https://glyph.fru.devlife-calendar) | Deadlines, focus time, agenda | $29 |
 | [`insurance`](https://glyph.fru.devlife-insurance) | Policies, claims, renewals, coverage gaps | $29 |
@@ -37,7 +38,7 @@ Each plugin reads only its own vault folder. Each vault stays on your machine. N
 | [`records`](https://glyph.fru.devlife-records) | Identity documents, legal, subscriptions | $19 |
 | [`social`](https://glyph.fru.devlife-social) | Contacts, relationships, birthdays, outreach | $19 |
 
-More domains (taxes, benefits, brand, business, content, real estate, intel) are in development and will be added as they're tested.
+More domains (benefits, brand, business, content, real estate, intel) are in development and will be added as they're tested.
 
 ---
 
