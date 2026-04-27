@@ -23,20 +23,20 @@ Each plugin reads only its own vault folder. Each vault stays on your machine. N
 
 ## Plugins
 
-| Plugin | What it does | Price |
-|---|---|---|
-| [`health`](https://glyph.fru.devlife-health) | Labs, medications, preventive care, wearables | $29 |
-| [`wealth`](https://glyph.fru.devlife-wealth) | Net worth, investments, debt, cash flow | $29 |
-| [`tax`](https://glyph.fru.devlife-tax) | Deadlines, estimates, deductions, year-end planning, CPA packet | $29 |
-| [`career`](https://glyph.fru.devlife-career) | Compensation, market data, job search, skills | $29 |
-| [`calendar`](https://glyph.fru.devlife-calendar) | Deadlines, focus time, agenda | $29 |
-| [`insurance`](https://glyph.fru.devlife-insurance) | Policies, claims, renewals, coverage gaps | $29 |
-| [`vision`](https://glyph.fru.devlife-vision) | Goals, OKRs, quarterly planning, scorecard | $29 |
-| [`explore`](https://glyph.fru.devlife-explore) | Travel, trips, documents, wishlist | $19 |
-| [`home`](https://glyph.fru.devlife-home) | Maintenance, expenses, seasonal tasks | $19 |
-| [`learning`](https://glyph.fru.devlife-learning) | Courses, books, goals, progress | $19 |
-| [`records`](https://glyph.fru.devlife-records) | Identity documents, legal, subscriptions | $19 |
-| [`social`](https://glyph.fru.devlife-social) | Contacts, relationships, birthdays, outreach | $19 |
+| Plugin | What it does |
+|---|---|
+| [`health`](https://glyph.fru.devlife-health) | Labs, medications, preventive care, wearables |
+| [`wealth`](https://glyph.fru.devlife-wealth) | Net worth, investments, debt, cash flow |
+| [`tax`](https://glyph.fru.devlife-tax) | Deadlines, estimates, deductions, year-end planning, CPA packet |
+| [`career`](https://glyph.fru.devlife-career) | Compensation, market data, job search, skills |
+| [`calendar`](https://glyph.fru.devlife-calendar) | Deadlines, focus time, agenda |
+| [`insurance`](https://glyph.fru.devlife-insurance) | Policies, claims, renewals, coverage gaps |
+| [`vision`](https://glyph.fru.devlife-vision) | Goals, OKRs, quarterly planning, scorecard |
+| [`explore`](https://glyph.fru.devlife-explore) | Travel, trips, documents, wishlist |
+| [`home`](https://glyph.fru.devlife-home) | Maintenance, expenses, seasonal tasks |
+| [`learning`](https://glyph.fru.devlife-learning) | Courses, books, goals, progress |
+| [`records`](https://glyph.fru.devlife-records) | Identity documents, legal, subscriptions |
+| [`social`](https://glyph.fru.devlife-social) | Contacts, relationships, birthdays, outreach |
 
 More domains (benefits, brand, business, content, real estate, intel) are in development and will be added as they're tested.
 
